@@ -237,3 +237,11 @@ This repository is distributed under the [Apache License 2.0](LICENSE).
 **Built for Java developers exploring the world of Generative AI.**
 
 [GitHub](https://github.com/unnivm) | [Book on Amazon](https://www.amazon.com/dp/B0HV3NF3Y5)
+
+## Support the Book
+
+If this repository helped you, please consider leaving an honest review on Amazon. Your feedback helps other Java developers discover the book and decide whether it's right for them.
+
+[**Leave a review on Amazon →**](https://www.amazon.com/dp/B0HV3NF3Y5)
+
+Thank you for your support!
